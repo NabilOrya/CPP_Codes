@@ -1,0 +1,13 @@
+Memory management is the process of controlling
+how much memory your program uses, and how it is used.
+This includes creating, using, and releasing memory
+when it is no longer needed.
+
+Do we have to manage memory yourself?
+Some times yes and sometimes no.
+If a program uses too much memory and forgets to 
+clean up that lead to slow performance or even crashes
+That's why understanding memory is important
+
+
+

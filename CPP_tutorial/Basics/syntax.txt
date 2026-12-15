@@ -1,0 +1,31 @@
+int main is a function, any code inside its curly brackets {} will be executed.
+cout is an object, used together with the insertion operator (<<) to output. 
+Every C++ statement ends with a semicolon ";"
+
+return 0; ends the main function.
+
+it is important to add "}" to end the main function.
+
+in the string "\n" means next line, "\n\n" means one line gap, "\t" means a tab space
+cout <<endl; can also move to next line.
+
+when we cout a string only the first word is printed because cin considers a space (whitespace, tabs, etc) as a terminating
+character, which means that it can only store a single word (even if you type many words):
+
+so we use getline(), this takes cin as first parameter, and string value as second.
+
+C-style String:
+string greeting1 = "Hello"; //Normal
+char greeting2[] = "Hello"; //C-style string
+
+Convert string to numbers
+stoi() //converts a string to an int
+stod() //converts a string to an double
+to_string() //converts a number to a string
+
+C Math:
+max(x,y)
+
+
+
+

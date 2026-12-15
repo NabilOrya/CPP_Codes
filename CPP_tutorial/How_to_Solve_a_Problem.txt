@@ -1,0 +1,6 @@
+A problem tells you what a program must do, but not how. So where do you start? Most programmers use four steps:
+
+1. Understand the problem
+2. Plan the solution
+3. Write the code
+4. Test the code

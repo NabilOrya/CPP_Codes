@@ -1,0 +1,38 @@
+string  stores text such as "Hello World". String values are surrounded by double qoutes
+
+int     stores integers (whole numbers), without decimals such as 123 or -123
+
+double  store floating point numbers with decimals such as 19.999 or -19.232
+
+char    stores single character, such as 'a' or 'B'. Char values are surrounded by single qoutes
+
+bool    stores values with two states: true or false
+
+const makes the variable unchangeable or read-only (when you declare a const variable, it must be assigned with a value)
+
+
+Data Type	Size	        Description
+bool	    1 byte	        Stores true or false values
+char	    1 byte	        Stores a single character/letter/number, or ASCII values
+int	        2 or 4 bytes	Stores whole numbers, without decimals
+float	    4 bytes	        Stores fractional numbers, containing one or more decimals. Sufficient for storing 6-7 decimal digits
+double	    8 bytes	        Stores fractional numbers, containing one or more decimals. Sufficient for storing 15 decimal digits
+string      32 bytes        On 64 bit systems std::string obj takes 32 bytes
+
+#include <iomanip> allows us to use setprecision() method so we can set number of digits after the decimal
+useful for things like prices
+
+#include <string> allows us to use strings(texts) in the code.
+
+
+The auto keyword automatically detects the type of a variable based on the value you assign to it.
+
+append() method can be used to concatenate the string
+string firstName = "John ";
+string lastName = "Doe";
+string fullName = firstName.append(lastName);
+cout << fullName;
+
+length() or size() method can be used to find the length of the string
+string txt = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+cout << "The length of the txt string is: " << txt.length();
